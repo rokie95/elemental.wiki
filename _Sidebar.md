@@ -1,2 +1,2 @@
 - Client Calls
-  - [login](https://github.com/rokie95/elemental/wiki/login-call)
+  - [login](https://github.com/rokie95/elemental/wiki/login)
